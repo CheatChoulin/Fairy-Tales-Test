@@ -3,14 +3,46 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Fairy Tales</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="./output.css">
 </head>
 <body>
+  <!-- header -->
+  <header class="w-full max-w-full h-auto flex justify-around items-center gap-21 p-4 bg-[#f5e5ca]">
+    <div class="flex items-center gap-2">
+       <div class="w-10 h-10 bg-[#fffaf2] rounded-md flex items-center justify-center">
+          <span class="text-[#85394b] font-bold text-2xl">M</span>
+       </div>
+
+       <h1 class="text-[#85394b] font-bold text-lg" style="font-family: Georgia, serif;">
+         Fairy Tales
+       </h1>
+
+    </div>
+    <div>
+      <a href="#" class="text-[#634d43] px-3 py-2 hover:text-[#85394b]">Home</a>
+      <a href="#" class="text-[#634d43] px-3 py-2 hover:text-[#85394b]">Explore Stories</a>
+      <a href="#" class="text-[#634d43] px-3 py-2 hover:text-[#85394b]">Subscription</a>
+      <a href="#" class="text-[#634d43] px-3 py-2 hover:text-[#85394b]">Favourites</a>
+    </div>
+    <div  class="relative inline-block">
+      <select
+        class="appearance-none bg-[#fffaf2] border border-[#e8d2b2] rounded-full px-2 py-2 pr-10 text-[#594438] text-lg outline-none cursor-pointer hover:bg-[#fdf3e5]">
+
+        <option value="en">English</option>
+        <option value="km">Khmer</option>
+        <option value="zh">Chinese</option>
+
+      </select>
+
+      <span class="absolute right-4 top-1/2 -translate-y-1/2 pointer-events-none text-[#594438]">⌄</span>
+    </div>
+  </header>
 
    <!-- Hero Section -->
-  <section class="flex w-full justify-center">
-    <div class="max-w-6xl w-full bg-[#f5e5ca] border border-[#eddbba] rounded-2xl p-4 grid md:grid-cols-2 gap-10 items-center">
+  <section class="flex w-full justify-center mt-15 px-4">
+    <div class="max-w-7xl w-full bg-[#f5e5ca] border border-[#eddbba] rounded-2xl p-4 grid md:grid-cols-2 gap-10 items-center">
 
       <!-- Left -->
       <div class="px-5 py-5">
@@ -20,9 +52,7 @@
 
         <h1 class="text-[#432b28] text-5xl font-bold leading-[1.15] mb-3">
           Big adventures for
-        </h1>
-        <h1 class="text-5xl font-bold italic text-[#84364d]">
-            little readers.
+          <span class="block italic text-[#84364d]">little readers.</span>
         </h1>
 
         <p class="text-sm text-[#806d60] leading-relaxed max-w-xs mb-4 mt-4">
@@ -36,10 +66,66 @@
 
       <!-- Right -->
       <div class="overflow-hidden rounded-xl bg-white aspect-[1.35/1]">
-        <img src="/" alt="">
+        <img src="/images/Moonlit Library Reading Nook.png" class=" w-full h-full object-cover block" alt="">
       </div>
     </div>
   </section>
+
+  <!-- card section -->
+   <section class="flex w-full justify-center py-15 px-4">
+      <div class="max-w-7xl w-full">
+        <div class="space-y-3">
+            <span class=" font-['Poppins'] text-[#c17b34] text-base">EDITOR’S PICKS</span>
+            <h2 class=" font-bold text-4xl font-['Playfair_Display']">Featured stories</h2>
+            <p class=" font-['Poppins'] text-sm text-[#6e554b]">Three lovely places to begin.</p>
+        </div>
+        <div class="grid md:grid-cols-3 gap-10">
+            <div class="rounded-2xl overflow-y-hidden border-[#e7d2b2] border-2 mt-5">
+                <img src="/images/photo_2026-12-30_16-14-37.png" alt=""
+                    class=" w-full h-45 object-cover block">
+                <div class="px-5 py-5 space-y-2">
+                    <span class=" font-['Poppins'] text-base text-[#792f42]">BEDTIME · 5 MIN</span>
+                    <h2 class=" font-bold text-2xl font-['Playfair_Display'] text-[#3b2620]">The Fox and the Moon</h2>
+                    <p class="font-['Poppins'] text-sm text-[#6e554b]">A curious fox follows a silver glow into the quiet
+                        woods.</p>
+
+                    <span class="bg-[#F1DFC3] rounded-full px-3.5 py-0.5 font-['Poppins']">Ages 5–7</span>
+                </div>
+
+            </div>
+
+            <div class="rounded-2xl overflow-y-hidden border-[#e7d2b2] border-2 mt-5">
+                <img src="/images/photo_2026-12-30_16-14-38.png" alt=""
+                    class=" w-full h-45 object-cover block">
+                <div class="px-5 py-5 space-y-2">
+                    <span class=" font-['Poppins'] text-base text-[#792f42]">BEDTIME · 5 MIN</span>
+                    <h2 class=" font-bold text-2xl font-['Playfair_Display'] text-[#3b2620]">The Fox and the Moon</h2>
+                    <p class="font-['Poppins'] text-sm text-[#6e554b]">A curious fox follows a silver glow into the quiet
+                        woods.</p>
+
+                    <span class="bg-[#F1DFC3] rounded-full px-3.5 py-0.5 font-['Poppins']">Ages 5–7</span>
+                </div>
+
+            </div>
+
+            <div class="rounded-2xl overflow-y-hidden border-[#e7d2b2] border-2 mt-5">
+                <img src="/images/photo_2026-12-30_16-14-37.png" alt=""
+                    class=" w-full h-45 object-cover block">
+                <div class="px-5 py-5 space-y-2">
+                    <span class=" font-['Poppins'] text-base text-[#792f42]">BEDTIME · 5 MIN</span>
+                    <h2 class=" font-bold text-2xl font-['Playfair_Display'] text-[#3b2620]">The Fox and the Moon</h2>
+                    <p class="font-['Poppins'] text-sm text-[#6e554b]">A curious fox follows a silver glow into the quiet
+                        woods.</p>
+
+                    <span class="bg-[#F1DFC3] rounded-full px-3.5 py-0.5 font-['Poppins']">Ages 5–7</span>
+                </div>
+
+            </div>
+
+
+        </div>
+      </div>
+    </section>
     
 </body>
 </html>
