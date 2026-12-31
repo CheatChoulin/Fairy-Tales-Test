@@ -8,12 +8,23 @@
       "Segoe UI Symbol", "Noto Color Emoji";
     --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono",
       "Courier New", monospace;
-    --color-amber-100: oklch(96.2% 0.059 95.617);
     --color-amber-400: oklch(82.8% 0.189 84.429);
     --spacing: 0.25rem;
+    --text-xs: 0.75rem;
+    --text-xs--line-height: calc(1 / 0.75);
+    --text-sm: 0.875rem;
+    --text-sm--line-height: calc(1.25 / 0.875);
+    --text-base: 1rem;
+    --text-base--line-height: calc(1.5 / 1);
+    --text-lg: 1.125rem;
+    --text-lg--line-height: calc(1.75 / 1.125);
+    --text-4xl: 2.25rem;
+    --text-4xl--line-height: calc(2.5 / 2.25);
     --font-weight-medium: 500;
     --font-weight-semibold: 600;
     --font-weight-bold: 700;
+    --tracking-wide: 0.025em;
+    --radius-2xl: 1rem;
     --default-font-family: var(--font-sans);
     --default-mono-font-family: var(--font-mono);
   }
@@ -179,9 +190,6 @@
   .hidden {
     display: none;
   }
-  .table {
-    display: table;
-  }
   .size-10 {
     width: calc(var(--spacing) * 10);
     height: calc(var(--spacing) * 10);
@@ -198,12 +206,6 @@
   }
   .max-w-\[1208px\] {
     max-width: 1208px;
-  }
-  .border-collapse {
-    border-collapse: collapse;
-  }
-  .resize {
-    resize: both;
   }
   .place-items-center {
     place-items: center;
@@ -237,9 +239,6 @@
   .border-\[\#e7d2b2\] {
     border-color: #e7d2b2;
   }
-  .bg-\[\#\] {
-    background-color: #;
-  }
   .bg-\[\#f1dfc3\] {
     background-color: #f1dfc3;
   }
@@ -249,9 +248,6 @@
   .bg-\[\#fffcf5\] {
     background-color: #fffcf5;
   }
-  .bg-amber-400 {
-    background-color: var(--color-amber-400);
-  }
   .px-3 {
     padding-inline: calc(var(--spacing) * 3);
   }
@@ -260,9 +256,6 @@
   }
   .px-6 {
     padding-inline: calc(var(--spacing) * 6);
-  }
-  .py-2 {
-    padding-block: calc(var(--spacing) * 2);
   }
   .py-2\.5 {
     padding-block: calc(var(--spacing) * 2.5);
@@ -297,9 +290,6 @@
   .text-\[\#792f42\] {
     color: #792f42;
   }
-  .underline {
-    text-decoration-line: underline;
-  }
   .shadow-md {
     --tw-shadow: 0 4px 6px -1px var(--tw-shadow-color, rgb(0 0 0 / 0.1)), 0 2px 4px -2px var(--tw-shadow-color, rgb(0 0 0 / 0.1));
     box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
@@ -310,20 +300,7 @@
       --tw-shadow-color: color-mix(in oklab, color-mix(in oklab, #3c141e 5%, transparent) var(--tw-shadow-alpha), transparent);
     }
   }
-  .outline {
-    outline-style: var(--tw-outline-style);
-    outline-width: 1px;
-  }
   @media (hover: hover) {
-    .hover\:bg-\[\#F1DFC3\]:hover {
-      background-color: #F1DFC3;
-    }
-    .hover\:bg-\[\#\]:hover {
-      background-color: #;
-    }
-    .hover\:bg-\[\#f1df\]:hover {
-      background-color: #f1df;
-    }
     .hover\:bg-\[\#f1dfc3\]:hover {
       background-color: #f1dfc3;
     }
@@ -332,20 +309,8 @@
     .lg\:flex {
       display: flex;
     }
-    .lg\:h-\[50px\] {
-      height: 50px;
-    }
-    .lg\:h-\[60px\] {
-      height: 60px;
-    }
-    .lg\:h-\[70px\] {
-      height: 70px;
-    }
     .lg\:h-\[80px\] {
       height: 80px;
-    }
-    .lg\:h-\[100px\] {
-      height: 100px;
     }
   }
 }
@@ -423,11 +388,6 @@
   inherits: false;
   initial-value: 0 0 #0000;
 }
-@property --tw-outline-style {
-  syntax: "*";
-  inherits: false;
-  initial-value: solid;
-}
 @layer properties {
   @supports ((-webkit-hyphens: none) and (not (margin-trim: block))) or ((-moz-orient: inline) and (not (color:rgb(from red r g b)))) {
     *, ::before, ::after, ::backdrop {
@@ -447,7 +407,6 @@
       --tw-ring-offset-width: 0px;
       --tw-ring-offset-color: #fff;
       --tw-ring-offset-shadow: 0 0 #0000;
-      --tw-outline-style: solid;
     }
   }
 }
