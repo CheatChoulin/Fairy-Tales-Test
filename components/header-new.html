@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link href="../src/output.css" rel="stylesheet" />
+  </head>
+  <body>
+    <header
+      class="border-b border-[#e7d2b2] bg-[#fff7e8] font-body shadow-md shadow-[#3c141e]/5">
+
+      <div
+        class="mx-auto flex h-[72px] max-w-[1208px] items-center justify-between px-6 lg:h-[80px]">
+
+        <!-- I wanna create the section for logo icon -->
+        <a href="#" class="flex items-center gap-2.5">
+          <span
+            class="grid size-[34px] place-items-center rounded-[9px] bg-[#f1dfc3]"
+            ><img src="#" alt="icon" />
+          </span>
+          <span class="font-title text-[23px] font-bold text-[#792f42]"
+            >Fairy Tales</span>
+        </a>
+
+        <!-- I wanna create nav link -->
+        <nav
+          class="hidden gap-2 text-[15px] font-medium text-[#6e554b] lg:flex">
+          <a
+            href="#"
+            class="rounded-full px-3.5 py-2.5 hover:bg-[#f1dfc3]bg-[#f1dfc3] font-semibold text-[#792f42] bg-[#f1dfc3]"
+            >Home</a>
+          <a href="#" class="rounded-full px-3.5 py-2.5 hover:bg-[#f1dfc3]"
+            >Stories</a>
+          <a href="#" class="rounded-full px-3.5 py-2.5 hover:bg-[#f1dfc3]"
+            >Subscription</a>
+          <a href="#" class="rounded-full px-3.5 py-2.5 hover:bg-[#f1dfc3]"
+            >Favourites</a>
+        </nav>
+
+        <!-- I wanna make the features work perfectly -->
+        <div class="flex items-center gap-2">
+          <select aria-label="Language" class="h-10 rounded-full border border-[#e7d2b2] bg-[#fffcf5] px-3">
+            <option>English</option>
+            <option>Khmer</option>
+            <option>Chinese</option>
+          </select>
+          <button aria-label="Night mode" class="grid h-10 min-w-10 place-items-center rounded-full border border-[#e7d2b2] bg-[#fffcf5]">🌙</button>
+          <button aria-label="Account" class="grid h-10 min-w-10 place-items-center rounded-full border border-[#e7d2b2] bg-[#fffcf5]">🧚</button>
+          <button aria-label="Log out" class="grid h-10 min-w-10 place-items-center rounded-full border border-[#e7d2b2] bg-[#fffcf5]">↪</button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- This is the popular section of the website -->
+      <section class="mx-auto max-w-[1208px] px-6 py-15">
+        <p class="text-xs font-semibold uppercase tracking-[1.2px] text-[#c17b34]">Reader favorites</p>
+        <h2 class="mt-2 font-title text-4xl font-bold">Popular stories</h2>
+        <p class="mt-2 text-base text-[#6e554b]">The ones little readers come back to again and again.</p>
+        <div class="mt-6 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+
+          <!-- First article -->
+          <article class="flex flex-col overflow-hidden rounded-2xl border border-[#e7d2b2] bg-[#fffcf5] shadow-lg shadow-[#3c141e]/5">
+            <div class="relative">
+              <img src="../src/image/photo_2026-12-30_16-14-36.jpg" alt="The Rabbit and the River" class="block w-full h-auto">
+              <button aria-label="Add to favorites" class="absolute top-3 right-3 grid size-8 place-items-center rounded-full bg-[#fffcf5] text-lg text-[#792f42] shadow">♡</button>
+            </div>
+            <div class="flex flex-1 flex-col p-5">
+              <p class="text-xs font-semibold tracking-wide text-[#792f42]">ADVENTURE · 5 MIN</p>
+              <h3 class="mt-3 font-title text-[22px] font-bold leading-7">The Rabbit and the River</h3>
+              <p class="mt-2 text-sm text-[#6e554b]">A brave rabbit builds a raft to cross the rushing river.</p>
+              <div class="mt-auto flex items-center justify-between pt-4">
+                <span class="rounded-full bg-[#f1dfc3] px-3 py-1 text-xs font-semibold">Ages 4–7</span>
+                <a href="#" class="text-sm font-semibold text-[#792f42]">Read story →</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Second article -->
+          <article class="flex flex-col overflow-hidden rounded-2xl border border-[#e7d2b2] bg-[#fffcf5] shadow-lg shadow-[#3c141e]/5">
+            <div class="relative">
+              <img src="../src/image/photo_2026-12-30_16-14-36.jpg" alt="The Rabbit and the River" class="block w-full h-auto">
+              <button aria-label="Add to favorites" class="absolute top-3 right-3 grid size-8 place-items-center rounded-full bg-[#fffcf5] text-lg text-[#792f42] shadow">♡</button>
+            </div>
+            <div class="flex flex-1 flex-col p-5">
+              <p class="text-xs font-semibold tracking-wide text-[#792f42]">BEDTIME · 5 MIN</p>
+              <h3 class="mt-3 font-title text-[22px] font-bold leading-7">The Bear Who Couldn’t Sleep</h3>
+              <p class="mt-2 text-sm text-[#6e554b]">When winter comes, one small bear is wide awake.</p>
+              <div class="mt-auto flex items-center justify-between pt-4">
+                <span class="rounded-full bg-[#f1dfc3] px-3 py-1 text-xs font-semibold">Ages 3–5</span>
+                <a href="#" class="text-sm font-semibold text-[#792f42]">Read story →</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Third article -->
+          <article class="flex flex-col overflow-hidden rounded-2xl border border-[#e7d2b2] bg-[#fffcf5] shadow-lg shadow-[#3c141e]/5">
+            <div class="relative">
+             <img src="../src/image/photo_2026-12-30_16-14-36.jpg" alt="The Rabbit and the River" class="block w-full h-auto" block>
+              <button aria-label="Add to favorites" class="absolute top-3 right-3 grid size-8 place-items-center rounded-full bg-[#fffcf5] text-lg text-[#792f42] shadow">♡</button>
+            </div>
+            <div class="flex flex-1 flex-col p-5">
+              <p class="text-xs font-semibold tracking-wide text-[#792f42]">MAGIC · 5 MIN</p>
+              <h3 class="mt-3 font-title text-[22px] font-bold leading-7">The Dragon’s Pocket</h3>
+              <p class="mt-2 text-sm text-[#6e554b]">A tiny dragon keeps a surprising treasure in his pocket.</p>
+              <div class="mt-auto flex items-center justify-between pt-4">
+                <span class="rounded-full bg-[#f1dfc3] px-3 py-1 text-xs font-semibold">Ages 6–8</span>
+                <a href="#" class="text-sm font-semibold text-[#792f42]">Read story →</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <!-- Just Footer -->
+    <footer class="border-t border-[#e7d2b2] bg-[#f8ecd7] text-[#6e554b]">
+      <div class="mx-auto flex max-w-[1208px] flex-col items-center justify-between gap-4 px-6 py-7 lg:flex-row">
+        <a href="#" class="flex items-center gap-2.5">
+          <span class="grid size-[34px] place-items-center rounded-[9px] bg-[#f1dfc3]">🏰</span>
+          <span class="whitespace-nowrap font-title text-[23px] font-bold text-[#792f42]">Fairy Tales</span>
+        </a>
+        <p class="text-sm lg:ml-auto">A little wonder before lights out.</p>
+        <nav class="flex flex-wrap justify-center text-[15px] font-medium">
+          <a href="#" class="px-3.5 py-2.5 hover:text-[#792f42]">Home</a>
+          <a href="#" class="px-3.5 py-2.5 hover:text-[#792f42]">Explore Stories</a>
+          <a href="#" class="px-3.5 py-2.5 hover:text-[#792f42]">Subscription</a>
+          <a href="#" class="px-3.5 py-2.5 hover:text-[#792f42]">Favorites</a>
+          <a href="#" class="px-3.5 py-2.5 hover:text-[#792f42]">Profile</a>
+        </nav>
+      </div>
+    </footer>
+  </body>
+</html>
